@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.0.0/asset.schema.json",
+  "schema": 1,
+  "name": "splitting-maul",
+  "title": "Splitting maul",
+  "description": "A heavy, thick-headed maul for splitting firewood, for Blender, with a forged head and a hickory handle.",
+  "version": "1.0.0",
+  "type": "assembly",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/splitting-maul",
+  "blender": {
+    "tested": "5.3"
+  },
+  "dependencies": {
+    "open": {
+      "StoryUniverseStudio/axe-head": "1.0.0",
+      "StoryUniverseStudio/tool-handle": "1.0.0",
+      "StoryUniverseStudio/wood-hickory": "1.0.0",
+      "StoryUniverseStudio/steel": "1.0.0",
+      "StoryUniverseStudio/forged-iron": "1.1.2",
+      "StoryUniverseStudio/wood-oak": "1.0.4",
+      "StoryUniverseStudio/weathering": "1.1.0"
+    },
+    "build": {
+      "StoryUniverseStudio/axe-head": "1.0.0",
+      "StoryUniverseStudio/tool-handle": "1.0.0",
+      "StoryUniverseStudio/wood-hickory": "1.0.0",
+      "StoryUniverseStudio/steel": "1.0.0",
+      "StoryUniverseStudio/forged-iron": "1.1.2",
+      "StoryUniverseStudio/wood-oak": "1.0.4",
+      "StoryUniverseStudio/weathering": "1.1.0",
+      "StoryUniverseStudio/wooden-board": "1.2.2"
+    }
+  }
+}
