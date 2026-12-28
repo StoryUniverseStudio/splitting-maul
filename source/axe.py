@@ -7,7 +7,7 @@ import bpy, math
 NAME = 'Splitting maul'; BIG = dict(Eye_length=.046, Eye_width=.019, Eye_point=.3)
 # type: (ready-made head, its settings, ready-made handle, its settings). The settings repeat the ready-made ones, and build.py stops if they differ
 TYPES = {
-    'Splitting maul': ('Splitting maul 190', dict(Seed=4, Length=.19, Edge_width=.075, Body_height=.07, Beard=0., Edge_curve=.007, Cheeks=.8, Poll_length=.05, Poll_thickness=.05, Wall=.016, Corner_radius=.004, Bevel=.02, Bevel_thickness=.014, **BIG), 'Maul handle 900', dict(Seed=9, Length=.9, Grip_width=.039, Grip_thickness=.029, Eye_depth=.07, Shoulder=.14, **BIG)),
+    'Splitting maul': ('Splitting maul 190', dict(Seed=4, Length=.19, Edge_width=.075, Body_height=.07, Beard=0., Edge_curve=.007, Cheeks=.8, Poll_length=.05, Poll_thickness=.05, Wall=.016, Bevel=.02, Bevel_thickness=.014, Corner_radius=.0075, Corner_bevel=.8, Back_rounding=.004, Blade_corners=.005, Crown=.6, **BIG), 'Maul handle 900', dict(Seed=9, Length=.9, Grip_width=.039, Grip_thickness=.029, Eye_depth=.07, Shoulder=.14, **BIG)),
 }
 
 
