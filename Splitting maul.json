@@ -1,0 +1,90 @@
+{
+  "recipe": 1,
+  "name": "Splitting maul",
+  "size": 0.03,
+  "worked_out": {"eye_depth": "=0.07"},
+  "parts": {
+    "Tool handle": "tool-handle/Tool handle",
+    "Contact grime": "weathering/Weathering",
+    "Wooden board": "wooden-board/Wooden board",
+    "Axe head": "axe-head/Axe head"
+  },
+  "materials": {
+    "Hickory": "wood-hickory/Hickory wood",
+    "Hickory end grain": "wood-hickory/Hickory wood",
+    "Oak": "wood-oak/Oak wood",
+    "Oak end grain": "wood-oak/Oak wood",
+    "Forged iron": "forged-iron/Forged iron",
+    "Sharpened steel": "steel/Sharpened steel"
+  },
+  "collections": [{"name": "Splitting maul metal"}],
+  "pieces": [
+    {
+      "name": "handle",
+      "part": "Tool handle",
+      "settings": {"Length": 0.9, "Grip width": 0.039, "Grip thickness": 0.029, "Eye depth": "=eye_depth", "Shoulder": 0.14, "Seed": 9},
+      "materials": {"Wood": "Hickory", "End grain": "Hickory end grain"},
+      "then": [
+        {
+          "part": "Contact grime",
+          "levels": ["Hero", "Standard"],
+          "settings": {
+            "Ironwork": {"collection": "Splitting maul metal"},
+            "Up from": {"assembly": "itself"},
+            "Grime reach": 0.0025,
+            "Stain length": 0.02,
+            "Edge dirt": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "wedge",
+      "at": [-0.001, 0, 0.0252],
+      "x": [0, 0, -1],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {"Length": 0.03, "Width": 0.0385, "Thickness": 0.0045, "Seed": 4, "Edge wear": 0.8, "Knocks": 0.6, "Cracks": 0, "Warp": 0},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"},
+      "then": [
+        {
+          "part": "Contact grime",
+          "levels": ["Hero", "Standard"],
+          "settings": {
+            "Ironwork": {"collection": "Splitting maul metal"},
+            "Up from": {"assembly": "itself"},
+            "Grime reach": 0.0025,
+            "Stain length": 0.02,
+            "Edge dirt": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "head",
+      "collection": "Splitting maul metal",
+      "part": "Axe head",
+      "settings": {
+        "Length": 0.19,
+        "Edge width": 0.075,
+        "Body height": "=eye_depth",
+        "Beard": 0,
+        "Edge curve": 0.007,
+        "Cheeks": 0.8,
+        "Poll length": 0.05,
+        "Poll thickness": 0.05,
+        "Wall": 0.016,
+        "Bevel": 0.02,
+        "Bevel thickness": 0.014,
+        "Seed": 4,
+        "Corner radius": 0.0075,
+        "Corner bevel": 0.8,
+        "Back rounding": 0.004,
+        "Blade corners": 0.005,
+        "Crown": 0.6
+      },
+      "materials": {"Metal": "Forged iron", "Edge metal": "Sharpened steel"}
+    }
+  ],
+  "ready_made": [{"name": "Splitting maul"}]
+}
