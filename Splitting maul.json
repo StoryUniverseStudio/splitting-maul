@@ -3,6 +3,16 @@
   "name": "Splitting maul",
   "size": 0.03,
   "worked_out": {"eye_depth": "=0.07"},
+  "uses": {
+    "axe-head": "github:StoryUniverseStudio/axe-head",
+    "forged-iron": "github:StoryUniverseStudio/forged-iron",
+    "steel": "github:StoryUniverseStudio/steel",
+    "tool-handle": "github:StoryUniverseStudio/tool-handle",
+    "weathering": "github:StoryUniverseStudio/weathering",
+    "wood-hickory": "github:StoryUniverseStudio/wood-hickory",
+    "wood-oak": "github:StoryUniverseStudio/wood-oak",
+    "wooden-board": "github:StoryUniverseStudio/wooden-board"
+  },
   "parts": {
     "Tool handle": "tool-handle/Tool handle",
     "Contact grime": "weathering/Weathering",
